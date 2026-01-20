@@ -40,6 +40,6 @@ Range tool
 none
 ````
 
-65535 - upper limit of key range 
-16 - capacity (maximum number of subranges)
-[] - list of active subranges (keys from the remaining subranges will be distributed among the active ones)
+- 65535 - upper limit of key range 
+- 16 - capacity (maximum number of subranges)
+- [] - list of active subranges (keys from the remaining subranges will be distributed among the active ones)
